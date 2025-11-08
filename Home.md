@@ -15,4 +15,4 @@
 **Leads:** Andrew Jayasinghe  
 **Members:** Dorian Todd  
 ## Chassis Box
-**Leads:** Marek Charles  
+**Leads:** Marek Charles and Teerth Patel  

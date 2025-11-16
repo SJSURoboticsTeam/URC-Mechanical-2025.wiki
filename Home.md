@@ -1,18 +1,22 @@
 # Mechanical Subteam
 **Lead:** Kate Oxley  
 **Mentors:** Brett Higginbotham and Sree Kavuru  
+**Mechanism Leads**: Charlotte Ho, Diego Oliva, Ethan Tran, Marek Charles, Teerth Patel, Andrew Jayasinghe   
+**Active Members**: Andrew Ou, Axxel Tan, Camilla Bautista, Christian Mercado, Conor Smith, Dorian Todd, Isabela Anderson, Jaden Santhana, Jenna Chen, Lainey Nguyen, Minh Doan, Nathan Pham, Sameer Siddiqui, Samuel Gilliam, Sandra Ramirez, Tran Nguyen, Ye Wint Nyan Kyaw  
 
 # Mechanisms
 ## Drive
 **Leads:** Marek Charles and Teerth Patel  
-**Members:** Christian Mercado, Conor Smith, Jaden Santhana, Samuel Gilliam, Tran Nguyen, Ye Wint Nyan Kyaw  
-## Science
+**Links**:  
+[Onshape](https://sjsuurc.onshape.com/documents/7d8455ad81395bf762bb79c9/w/68d5ef4af18102113c5e3cbc/e/5acdcc515d4e604682d5eca0)  
+[GitHub](https://github.com/orgs/SJSURoboticsTeam/projects/50/views/1)  
+
+## Science  
 **Leads:** Charlotte Ho, Diego Oliva, and Ethan Tran  
-**Members:** Andrew Ou, Lainey Nguyen, Nathan Pham, Sandra Ramirez  
 ## Suspension
 **Leads:** Andrew Jayasinghe  
 ## Mast
 **Leads:** Andrew Jayasinghe  
-**Members:** Dorian Todd  
 ## Chassis Box
 **Leads:** Marek Charles and Teerth Patel  
+

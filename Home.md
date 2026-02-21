@@ -1,7 +1,7 @@
 # Mechanical Subteam
 **Lead:** Kate Oxley  
 **Co-Lead:** Diego Oliva  
-**Mentors:** Brett Higginbotham and Sree Kavuru  
+**Mentors:** Brett Higginbotham, Maya Enriquez, Sree Kavuru  
 **Mechanism Leads**: Charlotte Ho, Ethan Tran, Marek Charles, Teerth Patel, Andrew Jayasinghe   
 **Active Members**: Andrew Ou, Axxel Tan, Camilla Bautista, Christian Mercado, Conor Smith, Dorian Todd, Isabela Anderson, Jaden Santhana, Jenna Chen, Lainey Nguyen, Minh Doan, Nathan Pham, Sameer Siddiqui, Samuel Gilliam, Sandra Ramirez, Tran Nguyen, Ye Wint Nyan Kyaw  
 
